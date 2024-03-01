@@ -10,3 +10,4 @@ The project aims to develop a  pinball machine using Arduino Uno microcontroller
 - Create an appealing playfield design with Barbie-themed elements.
 
 ## **Proposed Implementation:**
+Our pinball machine is comprised of 4 main parts being the field, launcher, flippers, and display. The field will contain sensors to track the ball when it falls through a hole. The launcher will rotate and push the ball when the player presses the launch button. There will be two flippers, one on each side of the launcher, that will flip up when the player presses the flipper button.
