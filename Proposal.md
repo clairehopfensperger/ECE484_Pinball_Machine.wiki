@@ -10,8 +10,4 @@ The project aims to develop a  pinball machine using Arduino Uno microcontroller
 - Develop a launcher mechanism to launch the pinball onto the playfield.
 - Create an appealing playfield design with Barbie-themed elements.
 
-## **Components Required:**
-
-
-
 ## **Proposed Implementation:**
