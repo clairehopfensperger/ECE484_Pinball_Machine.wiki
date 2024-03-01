@@ -1,17 +1,17 @@
 ## **Introduction:**
-The project aims to develop a  pinball machine using Arduino Uno microcontroller board. This pinball machine will incorporate various features such as a display for scoring, flippers for gameplay control, a launcher for launching the ball, and an intricately designed playfield to provide an engaging gaming experience.
+The project aims to develop a Barbie-themed pinball machine using Arduino Uno microcontroller board. This pinball machine will incorporate various features such as a display for scoring, flippers for gameplay control, a launcher for launching the ball, and an intricately designed playfield to provide an engaging gaming experience.
 <br>
 
 ## **Objectives:**
-- Design and implement a pinball machine with Arduino Uno.
+- Design and implement a Barbie-themed pinball machine with Arduino Uno.
 - Integrate a scoring display to track and showcase the player's score.
 - Incorporate flippers for controlling the movement of the pinball.
 - Develop a launcher mechanism to launch the pinball onto the playfield.
-- Create an appealing playfield design with Barbie-themed elements.
+- Create an appealing playfield with interactive elements.
 
 ## **Proposed Implementation:**
 The high-level goal of the game is to get as many points as possible with a limited number of balls, similar to skee-ball. Our game will have levels, and in order to advance to the next level, the player must hit a minimum point value, otherwise the game ends.
 
 <br>
 
-The field will consist of holes each correlating to a different point value. Under the play field, there will be sensors that track when balls fall through the holes. The launcher will constantly rotate back and forth between set angles and launch the ball when the player presses the launch button. There will be two flippers, one on each side of the launcher, that will flip up when the player presses the flipper button. The display will tie together all of the elements on the pinball machine. It will display the points collected, balls remaining, current level, and highest score/level reached.
+The field will consist of holes each correlating to a different point value. Under the play field, there will be sensors that track when balls fall through the holes. The launcher will constantly rotate back and forth between set angles and launch the ball when the player presses the launch button. There will be two flippers, one on each side of the launcher, that will flip up when the player presses the flipper buttons. The display will tie together all of the elements on the pinball machine. It will display the points collected, balls remaining, current level, and highest score/level reached.
