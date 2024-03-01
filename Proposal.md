@@ -1,3 +1,6 @@
+Group members: Claire Hopfensperger, Dana Clark, Marguerite Smith, and Mina Yang.
+<br> 
+
 ## **Introduction:**
 The project aims to develop a Barbie-themed pinball machine using Arduino Uno microcontroller board. This pinball machine will incorporate various features such as a display for scoring, flippers for gameplay control, a launcher for launching the ball, and an intricately designed playfield to provide an engaging gaming experience.
 <br>
