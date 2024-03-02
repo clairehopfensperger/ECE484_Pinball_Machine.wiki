@@ -27,7 +27,7 @@ The field will consist of holes each correlating to a different point value. Und
 - Flippers wiki
 - Launcher wiki
 - Field wiki
-- [Display wiki](https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki)
+- [Display wiki](https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki/Pinball-Display-Wiki)
 
 <br>
 
