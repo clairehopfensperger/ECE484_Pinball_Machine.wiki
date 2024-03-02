@@ -21,10 +21,17 @@ The high-level goal of the game is to get as many points as possible with a limi
 <br>
 
 The field will consist of holes each correlating to a different point value. Under the play field, there will be sensors that track when balls fall through the holes. The launcher will constantly rotate back and forth between set angles and launch the ball when the player presses the launch button. There will be two flippers, one on each side of the launcher, that will flip up when the player presses the flipper buttons. The display will tie together all of the elements on the pinball machine. It will display the points collected, balls remaining, current level, and highest score/level reached.
+<br><br>
+
+### In-depth info on pinball elements:
+- Flippers wiki
+- Launcher wiki
+- Field wiki
+- [Display wiki](https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki)
 
 <br>
 
-## Initial Pinball Design
+## Initial Pinball Design:
 <p align = "left">
 <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Machine/blob/main/Media/proposal_drawing.jpg" width = 600>
 </p><br>
