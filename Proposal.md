@@ -24,7 +24,7 @@ The field will consist of holes each correlating to a different point value. Und
 <br><br>
 
 ### In-depth info on pinball elements:
-- [Flippers](https://github.com/marguerites20/PinballFlippers/wiki/Proposal)
+- [Flippers wiki](https://github.com/marguerites20/PinballFlippers/wiki/Proposal)
 - [Launcher wiki](https://github.com/danaeclark/Pinball-Launcher/wiki)
 - [Field wiki](https://github.com/Yadouzi/Pinball_playfield/wiki/Pinball-Playfield-Wiki-Home)
 - [Display wiki](https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki/Pinball-Display-Wiki)
