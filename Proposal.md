@@ -31,7 +31,17 @@ The field will consist of holes each correlating to a different point value. Und
 
 <br>
 
-## Initial Pinball Design:
+## Pinball Design:
+
+### Design V1:
 <p align = "left">
-<img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Machine/blob/main/Media/proposal_drawing.jpg" width = 600>
+<img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Machine/blob/main/Media/proposal_drawing.jpg" width = 400>
 </p><br>
+
+### Design V2:
+
+<!--
+<p align = "left">
+<img src = "https://github.com/claairehopfensperger/ECE484_Pinball_Machine/blob/main/Media/proposal_drawing.jpg" width = 400>
+</p><br>
+-->
