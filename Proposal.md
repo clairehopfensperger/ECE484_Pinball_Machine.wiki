@@ -31,6 +31,20 @@ The field will consist of holes each correlating to a different point value. Und
 
 <br>
 
+## Pinball Game Process:
+<ol>
+<li>Player starts game</li>
+<li>Level 1 starts</li>
+<li>3 balls are released for player to set in launcher</li>
+<li>Display updates to show points needed to reach next level and how many allotted balls the player has yet to launch</li>
+<li>Player launches the balls and attempts to get them in the field holes</li>
+<li>If a ball falls in a field hole, the correlating points are determined by sensing which hole the ball fell into</li>
+<li>Display updates to show remaining points to reach next level and how many balls are left to launch</li>
+<li>After all 3 balls are launched, if player satisfies point requirement, next level starts with higher point requirement to move on, repeat steps 3-8</li>
+<li>After all 3 balls are launched, if player does not satisfy point requirement, game ends</li>
+</ol>
+<br>
+
 ## Pinball Design:
 
 ### Design V1:
