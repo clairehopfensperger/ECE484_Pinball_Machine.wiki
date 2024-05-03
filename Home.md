@@ -2,7 +2,7 @@ Welcome to the ECE484_Pinball_Machine wiki!
 <br><br>
 Created by Claire Hopfensperger, Dana Clark, Marguerite Smith, and Mina Yang.
 
-## Directory
+## Report and Information
 
 ### <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Project-Report">Proposal</a>
 
