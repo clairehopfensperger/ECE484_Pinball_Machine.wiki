@@ -42,4 +42,4 @@ In conclusion, the Barbie-themed pinball machine project was a rewarding endeavo
 - Marguerite Smith: Flippers
 - Mina Yang: Game Field
 
-**Date of Submission:** [05/09/2024]
+**Date of Submission:** 05/09/2024
