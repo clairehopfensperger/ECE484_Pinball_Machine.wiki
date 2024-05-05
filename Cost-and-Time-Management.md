@@ -1,7 +1,11 @@
-## Cost Management
-### Display
-### Flippers
-### Launcher
+## Display
+### Cost Management
+### Time Management
+## Flippers
+### Cost Management
+### Time Management
+## Launcher
+### Cost Management
 * Solenoid - $24.49
 * Jumper Wires - $1.43
 * Arduino Uno - $27.60
@@ -10,4 +14,7 @@
 * Servo Motor - $1.90
 
 **Total:** $69.91
-### Field
+### Time Management
+## Field
+### Cost Management
+### Time Management
