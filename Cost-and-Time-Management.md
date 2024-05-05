@@ -18,7 +18,6 @@
 | Ball Drop Detection           | Claire                     |
 | SPI Communication             | Claire                     |
 | Solenoid Integration          | Dana, Marguerite           |
-| Sensor Procurement            | Claire                     |
 
 
 ---
