@@ -15,6 +15,18 @@ The Barbie-themed pinball machine project aimed to design and implement an engag
 ## Game Process:
 The pinball game followed a structured process, starting with the player launching balls into the playfield and aiming to accumulate points within a limited number of balls. The game featured multiple levels, with increasing point requirements to advance. Players aimed to reach the next level by satisfying the point requirement, with the game ending if the requirement was not met.
 
+## Game Features:
+- **Rotating Launcher:** The pinball machine is equipped with a rotating launcher mechanism that allows players to aim and launch the pinball onto the playfield with precision, adding a dynamic element to gameplay.
+  
+- **Individually Operated Flippers:** Each flipper is individually operated, giving players precise control over the movement of the pinball and allowing for strategic gameplay maneuvers.
+  
+- **LCD Display with Scoring:** An LCD display is integrated into the pinball machine to showcase the player's score in real-time. The display provides feedback on points collected, remaining balls, current level, and highest score/level achieved, enhancing the gaming experience.
+  
+- **Interactive Playfield:** The playfield features an interactive design with various elements to challenge players and enhance gameplay. This includes:
+  - **Photosensor:** A photosensor is integrated into the playfield to detect the presence of the pinball, triggering responsive actions and adding an interactive element to gameplay.
+  - **Spinning Servo Obstacle:** A spinning servo obstacle is incorporated into the playfield, creating dynamic obstacles that players must navigate to progress in the game. This adds an element of unpredictability and challenge to gameplay.
+
+
 ## Challenges Faced:
 Throughout the project, we encountered several challenges, including:
 
