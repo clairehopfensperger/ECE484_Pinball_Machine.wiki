@@ -37,9 +37,9 @@ Our project provided valuable learning experiences, including:
 In conclusion, the Barbie-themed pinball machine project was a rewarding endeavor that allowed us to apply our technical skills and creativity to develop an entertaining and visually captivating game. Despite facing challenges along the way, our team successfully achieved our objectives and created a memorable gaming experience for players of all ages. We are proud of our accomplishments and look forward to future opportunities to further refine and expand upon our project.
 
 ## Project Team and Responsibilities:
-- Claire Hopfensperger: Display
-- Dana Clark: Launcher
-- Marguerite Smith: Flippers
-- Mina Yang: Game Field
+- [Claire Hopfensperger: Display](https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Display)
+- [Dana Clark: Launcher](https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Launcher)
+- [Marguerite Smith: Flippers](https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Flippers)
+- [Mina Yang: Game Field](https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Game-Field)
 
 **Date of Submission:** 05/09/2024
