@@ -1,3 +1,9 @@
+## Totals
+
+
+
+## Individual Components
+
 ## Display
 #### Cost Management
 #### Time Management
