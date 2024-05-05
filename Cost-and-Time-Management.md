@@ -24,6 +24,14 @@
 
 ## Total Project Cost
 
+| Pinball Task  | Total Cost (USD) |
+|---------------|-------------------|
+| Flippers      | $96.80            |
+| Launcher      | $69.91            |
+| Field         | $0                |
+| Display       | $0            |
+| **Total**     | **$213.14**       |
+
 ## Total Man Hours
 
 | Person    | Design Planning | Research | Component Procurement | Circuit Assembly | Mechanical Assembly | Coding/Programming | Testing/Troubleshooting | Documentation/Reporting | Total Hours Spent |
@@ -103,6 +111,7 @@
 | Testing and Troubleshooting       | 3           |
 | Documentation and Reporting       | 2           |
 | **Total Hours Spent**             | **15**   |
+
 ## Field
 
 ### Cost Management
