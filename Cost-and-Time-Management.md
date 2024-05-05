@@ -1,24 +1,24 @@
 ## Division of Tasks
 
-| Task                          | Responsible Person(s) |
-|-------------------------------|-----------------------|
-| Design Planning               |            |
-| Research                      |            |
-| Component Procurement         | Dana, Claire, Marguerite           |
-| Circuit Assembly              | Claire, Marguerite           |
-| Mechanical Assembly           | Marguerite, Dana, Claire           |
-| Coding and Programming        | Claire, Marguerite, Dana, Mina           |
-| Testing and Troubleshooting  |           |
-| Documentation and Reporting   | Marguerite           |
-| Decorating                    | Dana, Claire           |
-| Flipper Construction          | Marguerite           |
-| Plunger Mechanism             | Dana           |
-| Display Integration           | Claire           |
-| Game Field Construction       | Marguerite, Claire, Mina           |
-| Ball Drop Detection           | Claire           |
-| SPI Communication            | Claire          |
+| Task                          | Responsible Person(s)      |
+|-------------------------------|----------------------------|
+| Design Planning               |                            |
+| Research                      |                            |
+| Component Procurement         | Dana, Claire, Marguerite   |
+| Circuit Assembly              | Claire, Marguerite         |
+| Mechanical Assembly           | Marguerite, Dana, Claire   |
+| Coding and Programming        | Claire, Marguerite, Dana, Mina |
+| Testing and Troubleshooting   |                            |
+| Documentation and Reporting   | Marguerite                 |
+| Decorating                    | Dana, Claire               |
+| Flipper Construction          | Marguerite                 |
+| Plunger Mechanism             | Dana                       |
+| Display Integration           | Claire                     |
+| Game Field Construction       | Marguerite, Claire, Mina   |
+| Ball Drop Detection           | Claire                     |
+| SPI Communication             | Claire                     |
 | Solenoid Integration          | Dana, Marguerite           |
-| Sensor Procurement            | Claire           |
+| Sensor Procurement            | Claire                     |
 
 
 ---
@@ -29,10 +29,13 @@
 ---
 
 ## Display
-#### Cost Management
+
+### Cost Management
+
 #### Time Management
 
 ## Flippers
+
 ### Cost of the Project
 
 | Component                 | Quantity | Unit Cost (USD) | Total Cost (USD) |
@@ -67,7 +70,8 @@
 
 
 ## Launcher
-#### Cost Management
+
+### Cost Management
 
 | Item             | Cost   |
 |------------------|--------|
@@ -80,8 +84,10 @@
 
 **Total:** $69.91
 
-#### Time Management
+### Time Management
 
 ## Field
-#### Cost Management
+
+### Cost Management
+
 #### Time Management
