@@ -2,8 +2,8 @@
 
 | Task                          | Responsible Person(s)      |
 |-------------------------------|----------------------------|
-| Design Planning               |                            |
-| Research                      |                            |
+| Design Planning               | Dana, Claire, Marguerite   |
+| Research                      | Dana, Claire, Marguerite   |
 | Component Procurement         | Dana, Claire, Marguerite   |
 | Circuit Assembly              | Claire, Marguerite         |
 | Mechanical Assembly           | Marguerite, Dana, Claire   |
