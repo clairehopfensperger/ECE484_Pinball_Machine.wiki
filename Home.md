@@ -6,6 +6,8 @@ Created by Claire Hopfensperger, Dana Clark, Marguerite Smith, and Mina Yang.
 
 ### <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Proposal">Project Proposal</a>
 
+### <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Proposal">Cost & Time Management</a>
+
 ### <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Project-Report">Project Report</a>
 
 ## Project Components
