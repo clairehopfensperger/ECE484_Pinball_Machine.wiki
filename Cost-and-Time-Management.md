@@ -8,7 +8,7 @@
 | Circuit Assembly              | Claire, Marguerite         |
 | Mechanical Assembly           | Marguerite, Dana, Claire   |
 | Coding and Programming        | Claire, Marguerite, Dana, Mina |
-| Testing and Troubleshooting   |                            |
+| Testing and Troubleshooting   | Dana, Claire, Marguerite   |
 | Documentation and Reporting   | Marguerite                 |
 | Decorating                    | Dana, Claire               |
 | Flipper Construction          | Marguerite                 |
