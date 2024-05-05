@@ -82,6 +82,15 @@
 | Servo Motor      | $1.90  |
 | **Total**        | **$69.91** |
 
+| Component                 | Quantity | Unit Cost (USD) | Total Cost (USD) |
+|---------------------------|----------|------------------|------------------|
+| Solenoid                  | 1        | $24.49           | $24.49
+| Jumper Wires              | 1 Pack   | $1.43            | $1.43
+| Arduino Uno               | 1        | $27.60           | $27.60 
+| 12 V Battery Pack         | 2        | $5.99            | $11.98
+| Push Button               | 1        | $2.50            | $2.50
+| Servo Motor               | 1        | $1.90            | $1.90          
+| **Total**                 |          |                  | **$69.91**       |
 ### Time Management
 
 ## Field
