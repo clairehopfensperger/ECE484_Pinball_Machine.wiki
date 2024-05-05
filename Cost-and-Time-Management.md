@@ -1,10 +1,10 @@
-## Display
+# Display
 ### Cost Management
 ### Time Management
-## Flippers
+# Flippers
 ### Cost Management
 ### Time Management
-## Launcher
+# Launcher
 ### Cost Management
 * Solenoid - $24.49
 * Jumper Wires - $1.43
@@ -15,6 +15,6 @@
 
 **Total:** $69.91
 ### Time Management
-## Field
+# Field
 ### Cost Management
 ### Time Management
