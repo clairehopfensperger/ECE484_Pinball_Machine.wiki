@@ -71,7 +71,7 @@
 
 ## Launcher
 
-### Cost Management
+### Cost of the Project
 
 | Item             | Cost   |
 |------------------|--------|
