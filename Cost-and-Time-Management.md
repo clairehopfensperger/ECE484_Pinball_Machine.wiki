@@ -30,7 +30,7 @@
 | Launcher      | $69.91            |
 | Field         | $0                |
 | Display       | $0            |
-| **Total**     | **$213.14**       |
+| **Total**     | **$0**       |
 
 ## Total Man Hours
 
