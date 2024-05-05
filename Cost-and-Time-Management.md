@@ -92,7 +92,7 @@
 | Coding and Programming            | 1           |
 | Testing and Troubleshooting       | 3           |
 | Documentation and Reporting       | 2           |
-| **Total Hours Spent**             | ** 15  **   |
+| **Total Hours Spent**             | **15**   |
 ## Field
 
 ### Cost Management
