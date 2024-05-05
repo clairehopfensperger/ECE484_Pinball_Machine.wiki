@@ -1,9 +1,7 @@
-**## Totals**
+## Totals
 
 
 ---
-
-**## Individual Components**
 
 ## Display
 #### Cost Management
