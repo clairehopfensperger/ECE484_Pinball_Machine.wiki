@@ -22,7 +22,7 @@
 
 ---
 
-## Totals
+## Total Project Cost
 
 
 ---
