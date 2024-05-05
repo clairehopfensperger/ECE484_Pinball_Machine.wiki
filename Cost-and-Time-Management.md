@@ -5,7 +5,7 @@
 ### Cost Management
 ### Time Management
 ## Launcher
-### Cost Management
+#### Cost Management
 * Solenoid - $24.49
 * Jumper Wires - $1.43
 * Arduino Uno - $27.60
