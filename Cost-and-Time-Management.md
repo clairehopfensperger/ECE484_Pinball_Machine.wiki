@@ -22,7 +22,7 @@
 
 ---
 
-## Total Project Cost
+## Total Project Cost and Man Hours
 
 
 ---
