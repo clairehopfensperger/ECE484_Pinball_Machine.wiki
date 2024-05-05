@@ -1,9 +1,11 @@
 ## Display
-### Cost Management
-### Time Management
+#### Cost Management
+#### Time Management
+
 ## Flippers
-### Cost Management
-### Time Management
+#### Cost Management
+#### Time Management
+
 ## Launcher
 #### Cost Management
 * Solenoid - $24.49
@@ -14,7 +16,8 @@
 * Servo Motor - $1.90
 
 **Total:** $69.91
-### Time Management
+#### Time Management
+
 ## Field
-### Cost Management
-### Time Management
+#### Cost Management
+#### Time Management
