@@ -47,9 +47,26 @@
 
 ## Display
 
-### Cost Management
+### Cost of the Project
 
-#### Time Management
+| Component                 | Quantity | Unit Cost (USD) | Total Cost (USD) |
+|---------------------------|----------|------------------|------------------|        
+| **Total**                 |          |                  | **$0**       |
+
+### Hours and Time Spent
+
+| Task                              | Hours Spent |
+|-----------------------------------|-------------|
+| Design Planning                   | 0           |
+| Research                          | 0           |
+| Component Procurement             | 0           |
+| Circuit Assembly                  | 0           |
+| Mechanical Assembly               | 0           |
+| Coding and Programming            | 0         |
+| Testing and Troubleshooting       | 0           |
+| Documentation and Reporting       | 0           |
+| **Total Hours Spent**             | **0**    |
+
 
 ## Flippers
 
