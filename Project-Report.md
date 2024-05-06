@@ -26,6 +26,7 @@ The pinball game follows a structured process, starting with the player launchin
   - **Photosensor:** A photosensor is integrated into the playfield to detect the presence of the pinball, triggering responsive actions and adding an interactive element to gameplay.
   - **Spinning Servo Obstacle:** A spinning servo obstacle is incorporated into the playfield, creating dynamic obstacles that players must navigate to progress in the game. This adds an element of unpredictability and challenge to gameplay.
 
+## DEMO:
 TESTING: Watch testing of the game [here](https://www.youtube.com/shorts/vBTeoLElw1M).
 FINAL GAME: Watch finished gameplay [here]( ).
 
