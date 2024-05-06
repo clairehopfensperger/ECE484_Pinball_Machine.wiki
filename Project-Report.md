@@ -13,7 +13,7 @@ The Barbie-themed pinball machine project aimed to design and implement an engag
 4. **Appealing Playfield:** The playfield was intricately designed with interactive elements, including holes correlating to different point values. Sensors were installed beneath the playfield to track when balls fell through the holes, contributing to the overall gameplay experience.
 
 ## Game Process:
-The pinball game followed a structured process, starting with the player launching balls into the playfield or up the ramp and aiming to accumulate points within a limited number of three balls. The game features multiple levels, with increasing point requirements to advance. The player earns points by shooting the ball into three holes each worth a different amount of points. Players aim to reach the next level by satisfying the point requirement, with the game ending if the requirement is not met. 
+The pinball game follows a structured process, starting with the player launching balls into the playfield or up the ramp and aiming to accumulate points within a limited number of three balls. The game features multiple levels, with increasing point requirements to advance. The player earns points by shooting the ball into three holes each worth a different amount of points. Players aim to reach the next level by satisfying the point requirement, with the game ending if the requirement is not met. 
 
 ## Game Features:
 - **Rotating Launcher:** The pinball machine is equipped with a rotating launcher mechanism that allows players to aim and launch the pinball onto the playfield with precision, adding a dynamic element to gameplay.
