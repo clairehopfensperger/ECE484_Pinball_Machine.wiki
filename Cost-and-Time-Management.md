@@ -114,6 +114,12 @@
 
 ## Field
 
-### Cost Management
+### Cost of the Project
 
-#### Time Management
+| Component                 | Quantity | Unit Cost (USD) | Total Cost (USD) |
+|---------------------------|----------|------------------|------------------|        
+| **Total**                 |          |                  | **$0**       |
+### Time Management
+| Task                              | Hours Spent |
+|-----------------------------------|-------------|
+| **Total Hours Spent**             | **0**   |
