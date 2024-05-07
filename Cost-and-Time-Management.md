@@ -3,7 +3,7 @@
 | Task                          | Responsible Person(s)      |
 |-------------------------------|----------------------------|
 | Design Planning               | Dana, Claire, Marguerite, Mina   |
-| Research                      | Dana, Claire, Marguerite   |
+| Research                      | Dana, Claire, Marguerite, Mina   |
 | Component Procurement         | Dana, Claire, Marguerite, Mina   |
 | Circuit Assembly              | Claire, Marguerite         |
 | Mechanical Assembly           | Marguerite, Dana, Claire, Mina   |
@@ -14,7 +14,7 @@
 | Flipper Construction          | Marguerite                 |
 | Plunger Mechanism             | Dana                       |
 | Display Integration           | Claire                     |
-| Game Field Construction       | Marguerite, Claire    |
+| Game Field Construction       | Marguerite, Claire, Mina    |
 | Ball Drop Detection           | Claire                     |
 | SPI Communication             | Claire                     |
 | Solenoid Integration          | Dana, Marguerite           |
