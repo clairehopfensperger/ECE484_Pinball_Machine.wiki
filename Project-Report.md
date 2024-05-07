@@ -27,7 +27,7 @@ The pinball game follows a structured process, starting with the player launchin
   - **Spinning Servo Obstacle:** A spinning servo obstacle is incorporated into the playfield, creating dynamic obstacles that players must navigate to progress in the game. This adds an element of unpredictability and challenge to gameplay.
 
 ## Demo:
-TESTING: Watch testing of the game [here](https://www.youtube.com/shorts/vBTeoLElw1M).
+TESTING: Watch testing of the game [here](https://www.youtube.com/shorts/q-0z74U-QQc).
 
 FINAL GAME: Watch finished gameplay [here]( ).
 
