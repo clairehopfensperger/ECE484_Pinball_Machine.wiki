@@ -39,7 +39,7 @@
 | Claire    | 0 hours         | 0 hours  | 0 hour                | 0 hour           | 0 hours             | 0 hours          | 0 hours                 | 0 hours                 | 0 hours       |
 | Dana      | 3 hours         | 3 hours  | 1 hour                | 2 hours          | 1 hours             | 1 hours             | 5 hours                 | 3 hours                 | 18 hours           |
 | Marguerite| 3 hours         | 6 hours  | 1 hour                | 1 hour           | 2 hours             | 0.5 hours          | 2 hours                 | 4 hours                 | 19.5 hours       |
-| Mina      | 5 hours         | 1 hours  | 1 hours               | 1 hours          | 2 hours             | 0.5 hours             | 4 hours                 | 0 hours                 | 0 hours           |
+| Mina      | 5 hours         | 1 hours  | 1 hours               | 1 hours          | 3 hours             | 0.5 hours             | 4 hours                 | 5.5 hours                 | 21 hours           |
 | **Total** | **0 hours**     | **0 hours** | **0 hours**        | **0 hour**       | **0 hours**         | **0 hours**      | **0 hours**             | **0 hours**          | **0 hours**      |
 
 
@@ -136,11 +136,13 @@
 | Component                 | Quantity | Unit Cost (USD) | Total Cost (USD) |
 |---------------------------|----------|------------------|------------------| 
 | Arduino Uno               | 1        | $27.60           | $27.6            |  
-| photoresistor             | 1        |                  |                  |
+| photoresistor             | 1        | $0.3             | $0.3             |
 | IR sensor                 | 4        | $5               | $20              |
-| Servo Motor               | 1        | $                | $                |
-| LED                       | 1        | $                | $                |
-| **Total**                 |          |                  | **$0**       |
+| Servo Motor               | 1        | $1.9             | $1.9             |
+| LED                       | 1        | $0.06            | $0.06            |
+| 330 ohm Resistor          | 1        | $0.06            | $0.06            |
+| Male to Female Wire       | 18       | $0.1             | $1.8             |
+| **Total**                 |          |                  | **$51.72**       |
 ### Time Management
 | Task                              | Hours Spent |
 |-----------------------------------|-------------|
@@ -148,8 +150,8 @@
 | Research                          | 1           |
 | Component Procurement             | 1           |
 | Circuit Assembly                  | 1           |
-| Mechanical Assembly               | 2           |
-| Coding and Programming            | 0.5           |
+| Mechanical Assembly               | 3           |
+| Coding and Programming            | 0.5         |
 | Testing and Troubleshooting       | 4           |
-| Documentation and Reporting       |            |
-| **Total Hours Spent**             | **0**   |
+| Documentation and Reporting       | 5.5         |
+| **Total Hours Spent**             | **21**   |
