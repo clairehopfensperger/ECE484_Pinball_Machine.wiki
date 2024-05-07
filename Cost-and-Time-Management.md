@@ -2,13 +2,13 @@
 
 | Task                          | Responsible Person(s)      |
 |-------------------------------|----------------------------|
-| Design Planning               | Dana, Claire, Marguerite   |
+| Design Planning               | Dana, Claire, Marguerite, Mina   |
 | Research                      | Dana, Claire, Marguerite   |
-| Component Procurement         | Dana, Claire, Marguerite   |
+| Component Procurement         | Dana, Claire, Marguerite, Mina   |
 | Circuit Assembly              | Claire, Marguerite         |
-| Mechanical Assembly           | Marguerite, Dana, Claire   |
+| Mechanical Assembly           | Marguerite, Dana, Claire, Mina   |
 | Coding and Programming        | Claire, Marguerite, Dana |
-| Testing and Troubleshooting   | Dana, Claire, Marguerite   |
+| Testing and Troubleshooting   | Dana, Claire, Marguerite, Mina   |
 | Documentation and Reporting   | Marguerite                 |
 | Decorating                    | Dana, Claire               |
 | Flipper Construction          | Marguerite                 |
@@ -39,7 +39,7 @@
 | Claire    | 0 hours         | 0 hours  | 0 hour                | 0 hour           | 0 hours             | 0 hours          | 0 hours                 | 0 hours                 | 0 hours       |
 | Dana      | 3 hours         | 3 hours  | 1 hour                | 2 hours          | 1 hours             | 1 hours             | 5 hours                 | 3 hours                 | 18 hours           |
 | Marguerite| 3 hours         | 6 hours  | 1 hour                | 1 hour           | 2 hours             | 0.5 hours          | 2 hours                 | 4 hours                 | 19.5 hours       |
-| Mina      | 0 hours         | 0 hours  | 0 hours               | 0 hours          | 0 hours             | 0 hours             | 0 hours                 | 0 hours                 | 0 hours           |
+| Mina      | 5 hours         | 1 hours  | 1 hours               | 1 hours          | 1.5 hours             | 0.5 hours             | 0 hours                 | 0 hours                 | 0 hours           |
 | **Total** | **0 hours**     | **0 hours** | **0 hours**        | **0 hour**       | **0 hours**         | **0 hours**      | **0 hours**             | **0 hours**          | **0 hours**      |
 
 
@@ -134,7 +134,12 @@
 ### Cost of the Project
 
 | Component                 | Quantity | Unit Cost (USD) | Total Cost (USD) |
-|---------------------------|----------|------------------|------------------|        
+|---------------------------|----------|------------------|------------------| 
+| Arduino Uno               | 1        | $27.60           | $27.6            |  
+| photoresistor             | 1        |                  |                  |
+| IR sensor                 | 4        | $5               | $20              |
+| Servo Motor               | 1        | $                | $                |
+| LED                       | 1        | $                | $                |
 | **Total**                 |          |                  | **$0**       |
 ### Time Management
 | Task                              | Hours Spent |
