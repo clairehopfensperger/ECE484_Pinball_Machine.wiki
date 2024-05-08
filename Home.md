@@ -12,7 +12,7 @@ Created by Claire Hopfensperger, Dana Clark, Marguerite Smith, and Mina Yang.
 
 ## Project Components
 
-### <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Proposal">Proposal</a>
+### <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Display">Display</a>
 
 ### <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Flippers">Flippers</a>
 
