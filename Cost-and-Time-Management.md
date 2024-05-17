@@ -125,9 +125,9 @@
 | Circuit Assembly                  | 2           |
 | Mechanical Assembly               | 1           |
 | Coding and Programming            | 1           |
-| Testing and Troubleshooting       | 3           |
-| Documentation and Reporting       | 2           |
-| **Total Hours Spent**             | **15**   |
+| Testing and Troubleshooting       | 4           |
+| Documentation and Reporting       | 7           |
+| **Total Hours Spent**             | **22**   |
 
 ## Field
 
