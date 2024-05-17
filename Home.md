@@ -16,6 +16,6 @@ Created by Claire Hopfensperger, Dana Clark, Marguerite Smith, and Mina Yang.
 
 ### <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Flippers">Flippers</a>
 
-### <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Launcher">Launcher</a>
+### <a href="https://github.com/danaeclark/Pinball-Launcher/wiki/Launcher">Launcher</a>
 
 ### <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Machine/wiki/Game-Field">Game Field</a>
