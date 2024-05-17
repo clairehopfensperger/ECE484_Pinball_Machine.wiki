@@ -1,1 +1,1 @@
-launch
+[Launcher Wiki](https://github.com/danaeclark/Pinball-Launcher/wiki/Launcher)
