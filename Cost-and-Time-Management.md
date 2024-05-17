@@ -38,7 +38,7 @@
 |-----------|-----------------|----------|-----------------------|------------------|---------------------|---------------------|-------------------------|-------------------------|-------------------|
 | Claire    | 0 hours         | 0 hours  | 0 hour                | 0 hour           | 0 hours             | 0 hours          | 0 hours                 | 0 hours                 | 0 hours       |
 | Dana      | 3 hours         | 3 hours  | 1 hour                | 2 hours          | 1 hours             | 1 hours             | 5 hours                 | 3 hours                 | 18 hours           |
-| Marguerite| 3 hours         | 6 hours  | 1 hour                | 1 hour           | 2 hours             | 0.5 hours          | 2 hours                 | 4 hours                 | 19.5 hours       |
+| Marguerite| 3 hours         | 6 hours  | 1 hour                | 1 hour           | 2 hours             | 0.5 hours          | 10 hours                 | 4 hours                 | 27.5 hours       |
 | Mina      | 5 hours         | 1 hours  | 1 hours               | 1 hours          | 3 hours             | 0.5 hours             | 4 hours                 | 5.5 hours                 | 21 hours           |
 | **Total** | **0 hours**     | **0 hours** | **0 hours**        | **0 hour**       | **0 hours**         | **0 hours**      | **0 hours**             | **0 hours**          | **0 hours**      |
 
