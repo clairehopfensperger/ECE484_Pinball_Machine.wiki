@@ -5,7 +5,7 @@
 | Design Planning               | Dana, Claire, Marguerite, Mina   |
 | Research                      | Dana, Claire, Marguerite, Mina   |
 | Component Procurement         | Dana, Claire, Marguerite, Mina   |
-| Circuit Assembly              | Claire, Marguerite         |
+| Circuit Assembly              | Claire, Marguerite, Dana         |
 | Mechanical Assembly           | Marguerite, Dana, Claire, Mina   |
 | Coding and Programming        | Claire, Marguerite, Dana |
 | Testing and Troubleshooting   | Dana, Claire, Marguerite, Mina   |
