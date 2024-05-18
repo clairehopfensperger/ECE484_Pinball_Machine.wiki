@@ -71,7 +71,7 @@ Under each of the holes on the field is an IR sensor which is used to detect whe
   <br>
   Underside of pinball field showing ball detection IR sensors and field Arduino setup.
 </p>
-<br>
+<br><br>
 
 ## Machine Display
 I designed a pinball machine display by using Autodesk Fusion, and I laser-cut it out of clear acrylic at Miami University's Makerspace. I taped pink construction paper to one side of the display and I placed vinyl Barbie stickers that I designed and cut out at the Makerspace on the opposite side of the display. The rectangle cut out in the middle is for the LCD.
@@ -82,8 +82,45 @@ I designed a pinball machine display by using Autodesk Fusion, and I laser-cut i
   <br>
   Decorated Barbie pinball display.
 </p>
+<br><br>
+
+## Integration
+Once the ball detection was working, I could connect the display, field, and game logic together. By connecting the display, field, and game logic, my team could execute more thorough tests and see what limitations our pinball machine had so far. 
 <br>
+
+I only ran into one main issue during integration, and that was ball detection. The IR sensors I initially was using, which Marguerite had in a circuits kit, seemed to detect randomly and inconsistently, so I replaced them with similar IR sensors I ordered on Amazon. The new sensors worked very well with little error. I also had tried to place an IR sensor at the base of the game field to detect when balls fell between the flippers, but I could not get that sensor working reliably, so I made a revision to the game which is described in the next section (Step 6).
+<br><br>
+
+NOTE: The three IR sensors depicted in the images below are not the same sensors I used. Tinkercad only had one sensor component avaliable, which is shown below, but I used these [IR sensors](https://www.amazon.com/dp/B07W97H2WS?psc=1&ref=ppx_yo2ov_dt_b_product_details) in the actual pinball machine design.
+
+<br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/Pinball_Integration_Setup.png" width = 600>
+  <br>
+  Tinkercad visual circuit setup of the final integration design. The left Arduino is the display "Child" Arduino, and the right Arduino is the field "Parent" Arduino. The display consists of the 16x2 LCD screen. The field consists of three IR sensors, a white LED connected to a 220 Ohm resistor, and a photoresistor connected to a 10 kOhm resistor.
+  <br><br>
+
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/integration_setup_schematic.png" width = 600>
+  <br>
+  Tinkercad schematic of the final integration design. It directly reflects the visual circuit shown above.
+</p>
+<br>
+
+#### Demo: [Full Integration V0](https://youtu.be/b9cwSqQtKAc)
+In this Demo video, Dana, Marguerite, and I are testing the pinball machine for the first time with all of the components integrated. We launch the ball and try to get it in the field holes using the flippers. In the middle of the video, we run into an issue where the ball gets stuck on a part of the field. Testing the pinball machine for the first time was fun and also educational as we learned where we could improve our game.
+<br><br><br>
+
+
+## Revisions
+The main problem I ran into during integration was having the IR sensors make incorrect detections. Specifically, we initially had an IR sensor at the base of the field to detect when a ball fell between the two flippers, but that sensor would make detections without the ball passing by due to all of the nearby cardboard pieces. In order to fix this problem, I adjusted the game logic. Instead of giving the player three balls to get the goal points and advance to the next level, the player had a limited amount of time to reach the goal points but could launch as many balls as they desired. By changing the game logic, I eliminated the need for the IR sensor at the base of the pinball field completely.
+<br><br>
+
+#### Demo: [Full Integration V1](https://www.youtube.com/watch?v=YnTJ2PeujK8)
+This demo video shows the pinball game play after the game logic was revised. Mina and I try to launch the ball, get the ball in the field holes with the flippers, and reduce the goal points to zero before the timer runs out in order to advance to the next level. We do experience some incorrect ball detections, causing us to advance to a higher level than we should have, but these detection issues were resolved before our class demonstration.
+
+<br><br>
 
 
 ___
-### [Pinball Display Wiki](https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki)
+### Full Pinball Display Wiki [Here](https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki)
