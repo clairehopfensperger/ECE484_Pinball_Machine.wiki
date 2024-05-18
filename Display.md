@@ -1,7 +1,3 @@
-## Project Overview
-For my group's Barbie pinball machine, I designed and made the display, created pinball game logic, established a way to communicate between the display and the game field, implemented ball drop detection on the field, and helped decorate the machine.
-<br><br>
-
 ## Main Features
 - SPI communication between display Arduino and game field Arduino
 - Pinball game logic
@@ -10,9 +6,6 @@ For my group's Barbie pinball machine, I designed and made the display, created 
 - Machine display made of acrylic and vinyl stickers
 - Decorated machine with pink paper, assorted Barbie stickers, and gems.
 <br>
-
-This page includes an overview of all of the main features listed above, but to find more in-depth information on my design and development process for each part, visit the [Design Process](https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki/C.-Design-Process) page of this Wiki.
-<br><br><br>
 
 ## SPI Communication Protocol
 
@@ -38,7 +31,7 @@ The "Child" display Arduino runs the majority of the game logic. This Arduino co
 
 ## LCD Screen
 The LCD screen communicates information to the player. Its first message says `Welcome to Barbie Pinball!`, next it shows `LEVEL 1!!`, then it includes the main information of how many points the player needs to reach the next level (`Goal: #`), what level the player is current on (`LVL: #`), and how much time the player has to reach the next level (`Time: #`). If the player gets the goal points before the timer runs out, the player advances and the LCD shows what level the player advances to (`LEVEL #!!`) before returning to the main screen with all the information listed previously. When the timer runs out, the LCD displays `Game over! Top LVL: #` with the highest level the player reached.
-<br>
+<br><br>
 
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/LCD_0.JPG" width = 600>
@@ -66,12 +59,17 @@ The LCD screen communicates information to the player. Its first message says `W
 
 ## Ball Drop Detection
 Under each of the holes on the field is an IR sensor which is used to detect when the ball falls through. The IR sensors are active low, so they always return a 1 until they are triggered and then return a 0. The IR sensors were simple to set up as they only have three pins and connect directly to power, ground, and an Arduino digital pin. The IR sensor setup image below is from [here](https://circuitdigest.com/microcontroller-projects/interfacing-ir-sensor-module-with-arduino).
-<br>
+<br><br>
 
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/IR-Sensor-With-Arduino-Circuit.png" width = 600>
   <br>
   IR sensor setup with Arduino.
+  <br><br>
+
+  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/setup_v2_3.JPG" width = 500>
+  <br>
+  Underside of pinball field showing ball detection IR sensors and field Arduino setup.
 </p>
 <br>
 
@@ -86,26 +84,5 @@ I designed a pinball machine display by using Autodesk Fusion, and I laser-cut i
 </p>
 <br>
 
-## Decorated Pinball Machine
-In order to fully convey the Barbie theme my group was going for, we decorated the exterior of the pinball machine using pink construction paper, the vinyl stickers I created at the Makerspace, pink pipe cleaners, pink gemstones from Dollar Tree, and a printed picture of the Barbie Dream House.
-<br>
-
-<p align = "center">
-  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/setup_v2_0.JPG" height = 600>
-  <br>
-  Front view of the Barbie pinball machine.
-  <br><br>
-
-  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/setup_v2_1.JPG" height = 400>
-  <br>
-  Left view of the Barbie pinball machine.
-  <br><br>
-
-  <img src = "https://github.com/clairehopfensperger/ECE484_Pinball_Display/blob/main/Media/setup_v2_2.JPG" height = 400>
-  <br>
-  Right view of the Barbie pinball machine.
-</p>
-<br>
-
 ___
-### Next page: <a href="https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki/C.-Design-Process">C. Design Process</a>
+### [Pinball Display Wiki](https://github.com/clairehopfensperger/ECE484_Pinball_Display/wiki)
