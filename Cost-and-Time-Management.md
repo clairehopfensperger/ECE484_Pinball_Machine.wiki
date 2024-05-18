@@ -29,44 +29,55 @@
 | Flippers      | $96.80            |
 | Launcher      | $69.91            |
 | Field         | $46.72            |
-| Display       | $0            |
-| **Total**     | **$0**       |
+| Display       | $80.50            |
+| **Total**     | **$293.93**       |
 
 ## Total Man Hours
 
-| Person    | Design Planning | Research | Component Procurement | Circuit Assembly | Mechanical Assembly | Coding/Programming | Testing/Troubleshooting | Documentation/Reporting | Total Hours Spent |
-|-----------|-----------------|----------|-----------------------|------------------|---------------------|---------------------|-------------------------|-------------------------|-------------------|
-| Claire    | 0 hours         | 0 hours  | 0 hour                | 0 hour           | 0 hours             | 0 hours          | 0 hours                 | 0 hours                 | 0 hours       |
-| Dana      | 3 hours         | 3 hours  | 1 hour                | 2 hours          | 1 hours             | 1 hours             | 5 hours                 | 3 hours                 | 18 hours           |
-| Marguerite| 3 hours         | 6 hours  | 1 hour                | 1 hour           | 2 hours             | 0.5 hours          | 10 hours                 | 4 hours                 | 27.5 hours       |
-| Mina      | 5 hours         | 1 hours  | 1 hours               | 1 hours          | 3 hours             | 0.5 hours             | 4 hours                 | 5.5 hours                 | 21 hours           |
-| **Total** | **0 hours**     | **0 hours** | **0 hours**        | **0 hour**       | **0 hours**         | **0 hours**      | **0 hours**             | **0 hours**          | **0 hours**      |
-
+Person | Design Planning | Research | Component Procurement | Circuit Assembly | Mechanical Assembly | Coding/Programming | Testing/Troubleshooting | Documentation/Reporting | Total Hours Spent
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Claire | 1.5 hours | 2 hours | 2.17 hours | 4.25 hours | 2.92 hours | 3.58 hours | 12.75 hours | 7.67 hours | 36.83 hours
+Dana | 3 hours | 3 hours | 1 hour | 2 hours | 1 hours | 1 hours | 5 hours | 3 hours | 18 hours
+Marguerite | 3 hours | 6 hours | 1 hour | 1 hour | 2 hours | 0.5 hours | 10 hours | 4 hours | 27.5 hours
+Mina | 5 hours | 1 hours | 1 hours | 1 hours | 3 hours | 0.5 hours | 4 hours | 5.5 hours | 21 hours
+**Total** | **12.5 hours** | **12 hours** | **5.17 hours** | **8.25 hour** | **8.92 hours** | **5.58 hours** | **31.75 hours** | **20.17 hours** | **103.33 hours**
 
 ---
+
+<br>
 
 ## Display
 
 ### Cost of the Project
 
-| Component                 | Quantity | Unit Cost (USD) | Total Cost (USD) |
-|---------------------------|----------|------------------|------------------|        
-| **Total**                 |          |                  | **$0**       |
+Item | Quantity | Unit Cost | Total Cost
+-- | -- | -- | --
+Arduino UNO R3 | 2 | $27.00 | $54.00
+Breadboard | 2 | $2.00 | $4.00
+IR Sensors (10 pc) | 1 | $9.00 | $9.00
+Jumper Wires (Assorted) | 1 | $6.00 | $6.00
+Resistors (Assorted) | 1 | $5.00 | $5.00
+Acrylic |   | $0.00 | $0.00
+Vinyl Stickers |   | $0.00 | $0.00
+Cardboard |   | $0.00 | $0.00
+Craft Materials |   |  $0.00 | $2.50
+**Total**    |   | | **$80.50**
 
 ### Hours and Time Spent
 
 | Task                              | Hours Spent |
 |-----------------------------------|-------------|
-| Design Planning                   | 0           |
-| Research                          | 0           |
-| Component Procurement             | 0           |
-| Circuit Assembly                  | 0           |
-| Mechanical Assembly               | 0           |
-| Coding and Programming            | 0         |
-| Testing and Troubleshooting       | 0           |
-| Documentation and Reporting       | 0           |
-| **Total Hours Spent**             | **0**    |
+Design Planning | 1:30:00
+Research | 2:00:00
+Component Procurement | 2:10:00
+Circuit Assembly | 4:15:00
+Mechanical Assembly | 2:55:00
+Coding and Programming | 3:35:00
+Testing and Troubleshooting | 12:45:00
+Documentation and Reporting | 7:40:00
+**Total Hours Spent** | **36:50:00**
 
+<br><br>
 
 ## Flippers
 
@@ -102,6 +113,7 @@
 | Documentation and Reporting       | 4           |
 | **Total Hours Spent**             | **27.5**    |
 
+<br><br>
 
 ## Launcher
 
@@ -128,6 +140,8 @@
 | Testing and Troubleshooting       | 4           |
 | Documentation and Reporting       | 7           |
 | **Total Hours Spent**             | **22**   |
+
+<br><br>
 
 ## Field
 
